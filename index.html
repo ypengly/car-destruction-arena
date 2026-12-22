@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Car Destruction Arena</title><link rel="stylesheet" href="styles/main.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script></head><body>
+<div id="rotate">Rotate your device to landscape to play.</div>
+<div id="hud" class="hidden"><div class="top"><div><div class="bar"><i id="hp"></i></div><div id="dmg"></div></div>
+<div id="info"></div><div id="spd"></div></div><div id="toast"></div></div>
+<div class="pad" id="padL"><button data-k="left">◀</button><button data-k="right">▶</button></div>
+<div class="pad" id="padR"><button data-k="up">GO</button><button data-k="down">REV</button><button data-k="nitro">NOS</button><button data-k="ability">WAVE</button><button data-k="pause" style="position:fixed;top:44px;right:8px;width:48px;height:48px">II</button></div>
+<div id="menu" class="screen"><h1>CAR DESTRUCTION ARENA</h1><div id="coins"></div>
+<div class="row"><button id="bClassic">Classic Demolition</button><button id="bSurv">Survival</button></div>
+<div class="row" id="shop"></div><div class="row"><button id="bQual">Quality: High</button></div></div>
+<div id="over" class="screen hidden"><h1 id="otitle"></h1><div id="otext"></div><button id="bBack">Back to garage</button></div>
+<div id="pause" class="screen hidden"><h1>PAUSED</h1><button id="bRes">Resume</button><button id="bQuit">Quit</button></div>
+<script type="module" src="src/main.js"></script></body></html>
